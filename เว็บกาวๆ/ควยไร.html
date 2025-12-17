@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>เป็นควยไร.com</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 40px; }
+      .container { max-width: 600px; margin: auto; }
+      input, button { padding: 10px; margin-top: 10px; width: 100%; }
+      .answer { margin-top: 20px; padding: 15px; background: #f0f0f0; border-radius: 5px; }
+    </style>
+</head>
+<body>
+  <div class="container">
+    <h1>มึงอายุเท่าไร</h1>
+    <input type="text" id="question" placeholder="พิมพ์อายุของคุณมึงที่นี่ตรงนี้ไอสาตตต...">
+    <button onclick="answerQuestion()">ทำนายสถานะการณ์</button>
+    <div id="answer" class="answer"></div>
+  </div>
+
+  <script>
+    function answerQuestion() {
+      const q = document.getElementById("question").value;
+      let a = "";
+        if(q.includes("18")) {
+            a = "มึงเป็นเกย์";
+        } else if(q.includes("19")) {
+            a = "มึงเป็นเกย์55";
+        } else if(q.includes("20")) {
+            a = "มึงเป็นเกย์555";
+        } else if(q.includes("21")) {
+            a = "มึงเป็นเกย์555";
+        } else if(q.includes("22")) {
+            a = "ไอเกย์แก่ mo ha ha hah";
+        } else if(q.includes("23")) {
+            a = "ไอเกย์แก่ mo ha ha hah";
+        } else if(q.includes("24")) {
+            a = "ไอเกย์แก่ mo ha ha hah";
+        } else if(q.includes("25")) {
+            a = "ไอเกย์แก่ mo ha ha hah";
+        } else if(q.includes("26")) {
+            a = "ไอเกย์แก่ mo ha ha hah";
+        } else if(q.includes("27")) {
+            a = "ไอเกย์แก่ mo ha ha hah";
+        } else if(q.includes("28")) {
+            a = "ไอเกย์แก่ mo ha ha hah";
+        } else {
+            a = "พิมพ์ใหม่ไอสาตต";
+        }
+      document.getElementById("answer").innerText = a;
+    }
+  </script>
+</body>
+</html>
